@@ -6,4 +6,5 @@ Here is my documentation.
 --- | --- | --- 
 | col1 text | col2 text | col3 text |
 ## Image
+![Computer components](https://github.com/BrunoOlvera/software-documentation/blob/main/Componentes_de_un_PC.png)
 
