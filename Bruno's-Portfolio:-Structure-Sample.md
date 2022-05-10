@@ -13,6 +13,7 @@ Here is my documentation.
 | col1 text | col2 text | col3 text |
 ## Image
 ![Computer components](https://github.com/BrunoOlvera/software-documentation/blob/main/Componentes_de_un_PC.png)
+Notes regarding the image.
 ## Email link
 [bruno.olvera.1991@hotmail.com](mailto:bruno.olvera.1991@hotmail.com)
 
